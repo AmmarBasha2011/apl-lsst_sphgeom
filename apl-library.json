@@ -1,0 +1,20 @@
+{
+  "name": "lsst_sphgeom",
+  "package": "lsst-sphgeom",
+  "version": "1.0.0",
+  "title": "مكتبة lsst_sphgeom — مكتبة lsst للغة APL للغة APL",
+  "description": "مكتبة lsst للغة APL. كلمات عربية للغة APL تلف حزمة lsst.",
+  "entry": "lsst_sphgeom_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lsst-sphgeom"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lsst_sphgeom"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lsst_sphgeom"
+}
